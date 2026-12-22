@@ -3,182 +3,182 @@
   "mods": [
     {
       "name": "AI-Improvements-1.20-0.5.2.jar",
-      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/AI-Improvements-1.20-0.5.2.jar",
+      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/releases/download/v1.0/AI-Improvements-1.20-0.5.2.jar",
       "sha256": "575a4a8e00f982c064d54bb3e73e5cda2d14414de054a471a3daf3f58bdf560a"
     },
     {
       "name": "armorstandarms-forge-1.20.1-1.0.0.jar",
-      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/armorstandarms-forge-1.20.1-1.0.0.jar",
+      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/releases/download/v1.0/armorstandarms-forge-1.20.1-1.0.0.jar",
       "sha256": "721889623d5d76b4d1985ad5b40015a6be9fd7fcdde3f8cf13b1506493c87e98"
     },
     {
       "name": "Clumps-forge-1.20.1-12.0.0.4.jar",
-      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/Clumps-forge-1.20.1-12.0.0.4.jar",
+      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/releases/download/v1.0/Clumps-forge-1.20.1-12.0.0.4.jar",
       "sha256": "1d1cfcf386f182b1d0bdbe4bd4fc57b96234e8c7468e95e1575ad4dd6433243a"
     },
     {
       "name": "cpm-pv-compat-1.1.3.jar",
-      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/cpm-pv-compat-1.1.3.jar",
+      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/releases/download/v1.0/cpm-pv-compat-1.1.3.jar",
       "sha256": "ede661b538760363d9158d3e80ff053bf2cf39dca341e3d4128d1b083e56cc98"
     },
     {
       "name": "darkcap-forge-1.20.1-1.0.7.jar",
-      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/darkcap-forge-1.20.1-1.0.7.jar",
+      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/releases/download/v1.0/darkcap-forge-1.20.1-1.0.7.jar",
       "sha256": "8c49b2a1b88c8996e8a3fd645a4864ebc407ff3a697f28c4271edac80137eb74"
     },
     {
       "name": "darkdeath-forge-1.20.1-1.0.3.jar",
-      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/darkdeath-forge-1.20.1-1.0.3.jar",
+      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/releases/download/v1.0/darkdeath-forge-1.20.1-1.0.3.jar",
       "sha256": "7239813f9ce319f89bd479ffd99468793c04123ebed669433f96d12bc5073184"
     },
     {
       "name": "darkflight-forge-1.20.1-1.0.8.jar",
-      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/darkflight-forge-1.20.1-1.0.8.jar",
+      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/releases/download/v1.0/darkflight-forge-1.20.1-1.0.8.jar",
       "sha256": "ce7ae9f30a7cb5d34d01667fd51d90b5a032ddb7a8715880e8e8a2421ccd1ee3"
     },
     {
       "name": "darkglint-forge-1.20.1-1.0.3.jar",
-      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/darkglint-forge-1.20.1-1.0.3.jar",
+      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/releases/download/v1.0/darkglint-forge-1.20.1-1.0.3.jar",
       "sha256": "d79df27bf6f6f5f5c27bd053763d702ebd7d5ca67b31cb11fca3712bc7255031"
     },
     {
       "name": "darkheads-forge-1.20.1-1.0.6.jar",
-      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/darkheads-forge-1.20.1-1.0.6.jar",
+      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/releases/download/v1.0/darkheads-forge-1.20.1-1.0.6.jar",
       "sha256": "a938fcee7da8e3f981ed2c412103b409df8a2be96c505a911159ee6cb598dc8e"
     },
     {
       "name": "darkmagnet-forge-1.20.1-1.0.0.jar",
-      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/darkmagnet-forge-1.20.1-1.0.0.jar",
+      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/releases/download/v1.0/darkmagnet-forge-1.20.1-1.0.0.jar",
       "sha256": "465c27782d92947a98a1d23e36ea8653c8b7c7b38888875a7015464dc32dc924"
     },
     {
       "name": "darkrtp-forge-1.20.1-1.0.9.jar",
-      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/darkrtp-forge-1.20.1-1.0.9.jar",
+      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/releases/download/v1.0/darkrtp-forge-1.20.1-1.0.9.jar",
       "sha256": "61a3b92ab5abb4eb5d85c7329dc3c670dbbfafa57cd2ffc0083b16c7f175788a"
     },
     {
       "name": "darksleep-forge-1.20.1-1.0.0.jar",
-      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/darksleep-forge-1.20.1-1.0.0.jar",
+      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/releases/download/v1.0/darksleep-forge-1.20.1-1.0.0.jar",
       "sha256": "8d5f106e6f208608acb276e5d2330c5c19e4504c63038801d62b23f98a6ab705"
     },
     {
       "name": "darksmelting-forge-1.20.1-1.0.5.jar",
-      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/darksmelting-forge-1.20.1-1.0.5.jar",
+      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/releases/download/v1.0/darksmelting-forge-1.20.1-1.0.5.jar",
       "sha256": "629833c3d9b6b399443d035a5178f4a0144bd8ac0cc3b704484d2ad7fbfcf557"
     },
     {
       "name": "darksmithing-forge-1.20.1-1.0.5.jar",
-      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/darksmithing-forge-1.20.1-1.0.5.jar",
+      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/releases/download/v1.0/darksmithing-forge-1.20.1-1.0.5.jar",
       "sha256": "66acb73c4e7a131f451a70da3d0ca7ad41aae87de9210480d8961ff5bcb02c7e"
     },
     {
       "name": "darkspawn-forge-1.20.1-1.1.6.jar",
-      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/darkspawn-forge-1.20.1-1.1.6.jar",
+      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/releases/download/v1.0/darkspawn-forge-1.20.1-1.1.6.jar",
       "sha256": "17501ef4f2fa659dad6898e31ad0b970972f871b9c157e7abe02fce4e547e605"
     },
     {
       "name": "darktides-forge-1.20.1-1.1.2a.jar",
-      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/darktides-forge-1.20.1-1.1.2a.jar",
+      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/releases/download/v1.0/darktides-forge-1.20.1-1.1.2a.jar",
       "sha256": "1c8b44dcb9ad3a345b9ff09d72eee8cb2618f0c74df7f9e34d788dc751a400fb"
     },
     {
       "name": "darktimer-forge-1.20.1-1.0.9.jar",
-      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/darktimer-forge-1.20.1-1.0.9.jar",
+      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/releases/download/v1.0/darktimer-forge-1.20.1-1.0.9.jar",
       "sha256": "a134ee4840e9e409dee2b4d68144792861c33f847d618e88ad276bf017be3d56"
     },
     {
       "name": "darkunbug-forge-1.20.1-1.0.1.jar",
-      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/darkunbug-forge-1.20.1-1.0.1.jar",
+      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/releases/download/v1.0/darkunbug-forge-1.20.1-1.0.1.jar",
       "sha256": "2ed5b121c8d5860c0679c71417a749c877acd91a1641baa3f3d3b9e0f7e77fd1"
     },
     {
       "name": "darkwooly-forge-1.20.1-1.0.6.jar",
-      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/darkwooly-forge-1.20.1-1.0.6.jar",
+      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/releases/download/v1.0/darkwooly-forge-1.20.1-1.0.6.jar",
       "sha256": "0456477ad2abe2c0ca685726d3ad1679ed53f44c1c5dd497301c66cca4ddc200"
     },
     {
       "name": "darkzoom-forge-1.20.1-1.0.1.jar",
-      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/darkzoom-forge-1.20.1-1.0.1.jar",
+      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/releases/download/v1.0/darkzoom-forge-1.20.1-1.0.1.jar",
       "sha256": "c84e13c6babfa876df27f54ec00511b89ece63e25b9ede84b01ef00edbd989fe"
     },
     {
       "name": "DEDsafio4RuletaFanProject-1.3.3.jar",
-      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/DEDsafio4RuletaFanProject-1.3.3.jar",
+      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/releases/download/v1.0/DEDsafio4RuletaFanProject-1.3.3.jar",
       "sha256": "27c9e2295cdfc6a092b7184bea31bea7c9a074d7495a46da123d0bdb88a115be"
     },
     {
       "name": "ferritecore-6.0.1-forge.jar",
-      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/ferritecore-6.0.1-forge.jar",
+      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/releases/download/v1.0/ferritecore-6.0.1-forge.jar",
       "sha256": "9c2c9396a49e796d88497758caa4637d2bcbb433c318e2dd9cebcffbaf0f6c54"
     },
     {
       "name": "framework-forge-1.20.1-0.8.0.jar",
-      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/framework-forge-1.20.1-0.8.0.jar",
+      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/releases/download/v1.0/framework-forge-1.20.1-0.8.0.jar",
       "sha256": "37c267f46d8b8dfa81bae8c9fa9fa6467e456cadecae10722ee91b43437f25a0"
     },
     {
       "name": "gamemenumodoption-mc1.20.1-2.2.1.jar",
-      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/gamemenumodoption-mc1.20.1-2.2.1.jar",
+      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/releases/download/v1.0/gamemenumodoption-mc1.20.1-2.2.1.jar",
       "sha256": "c2d9d21e776b95820d70169354b4669fcbd0791100a88a2b3892d4969b81c875"
     },
     {
       "name": "geckolib-forge-1.20.1-4.8.4.jar",
-      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/geckolib-forge-1.20.1-4.8.4.jar",
+      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/releases/download/v1.0/geckolib-forge-1.20.1-4.8.4.jar",
       "sha256": "c04abba4fd354dd8c0e8a732f1f05f4dca893d2e1d962b2ab128bbd411478747"
     },
     {
       "name": "geckolib-forge-1.20.1-4.8.6.jar",
-      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/geckolib-forge-1.20.1-4.8.6.jar",
+      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/releases/download/v1.0/geckolib-forge-1.20.1-4.8.6.jar",
       "sha256": "6a7b96faf47ff6f925a0934795a3a61fca098fb82881f5be5b48bb6e18ab4019"
     },
     {
       "name": "getittogetherdrops-forge-1.20-1.3.jar",
-      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/getittogetherdrops-forge-1.20-1.3.jar",
+      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/releases/download/v1.0/getittogetherdrops-forge-1.20-1.3.jar",
       "sha256": "01e07848b9f741c713bc5b96469a4fbacf950c1285a65de2b153c32474dbdd1f"
     },
     {
       "name": "instantzoom-forge-1.20.1-1.0.2.jar",
-      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/instantzoom-forge-1.20.1-1.0.2.jar",
+      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/releases/download/v1.0/instantzoom-forge-1.20.1-1.0.2.jar",
       "sha256": "68310be7048d30f0e50b49d7021b4c0ed26b830dbd15f25d83119cedc6bdcbf4"
     },
     {
       "name": "konkrete_forge_1.8.0_MC_1.20-1.20.1.jar",
-      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/konkrete_forge_1.8.0_MC_1.20-1.20.1.jar",
+      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/releases/download/v1.0/konkrete_forge_1.8.0_MC_1.20-1.20.1.jar",
       "sha256": "e78686b92c3761ec26eb9d3c53efdd3d6ca77981cbd3723995e1163b7103ae0b"
     },
     {
       "name": "Log-Begone-Forge-1.20.1-1.0.8.jar",
-      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/Log-Begone-Forge-1.20.1-1.0.8.jar",
+      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/releases/download/v1.0/Log-Begone-Forge-1.20.1-1.0.8.jar",
       "sha256": "7ac59d4a83c7841f46d1182b626f7b0d229b9159b8ec1a63d7a7dd40fc817adc"
     },
     {
       "name": "melody_forge_1.0.3_MC_1.20.1-1.20.4.jar",
-      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/melody_forge_1.0.3_MC_1.20.1-1.20.4.jar",
+      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/releases/download/v1.0/melody_forge_1.0.3_MC_1.20.1-1.20.4.jar",
       "sha256": "933e2a7e79c4594f965f7f7d00b1f28a98ec2a180ad8f9f90310a266fe5cf5d8"
     },
     {
       "name": "morningglory-forge-1.20.1-1.0.0.jar",
-      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/morningglory-forge-1.20.1-1.0.0.jar",
+      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/releases/download/v1.0/morningglory-forge-1.20.1-1.0.0.jar",
       "sha256": "3edb47dac7db3d03c84cd5981035e7598b7f3744c0b8956b9bb3a496ee2101e4"
     },
     {
       "name": "nofirespread-forge-1.20.1-1.0.0.jar",
-      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/nofirespread-forge-1.20.1-1.0.0.jar",
+      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/releases/download/v1.0/nofirespread-forge-1.20.1-1.0.0.jar",
       "sha256": "9656be3dddcb3d43482962bce4d6006dd7b2a01ca9041f40e817a35d8bcb8094"
     },
     {
       "name": "noglobalsounds-forge-1.20.1-1.0.0.jar",
-      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/noglobalsounds-forge-1.20.1-1.0.0.jar",
+      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/releases/download/v1.0/noglobalsounds-forge-1.20.1-1.0.0.jar",
       "sha256": "5b0c3dc606422cbb2756f9083d7e5c97d2371968a5a54fb4ccf7f4baadf21ae6"
     },
     {
       "name": "rubidium-extra-0.5.4.4+mc1.20.1-build.131.jar",
-      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/rubidium-extra-0.5.4.4%2Bmc1.20.1-build.131.jar",
+      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/releases/download/v1.0/rubidium-extra-0.5.4.4%2Bmc1.20.1-build.131.jar",
       "sha256": "32c28582040dfab4e167542bf319107296e9eff3cb17f4f576eba036f2d256da"
     },
     {
       "name": "starlight-1.1.2+forge.1cda73c.jar",
-      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/starlight-1.1.2%2Bforge.1cda73c.jar",
+      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/releases/download/v1.0/starlight-1.1.2%2Bforge.1cda73c.jar",
       "sha256": "e90763c86d362c7cb427dbb70e89985c11a882fdd69ae7d04ac2e23a106eb500"
     }
   ],
