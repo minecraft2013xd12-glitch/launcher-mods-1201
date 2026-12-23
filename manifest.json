@@ -1,5 +1,5 @@
 {
-  "manifest_version": "1.0.3",
+  "manifest_version": "1.0.2",
   "mods": [
     {"name": "AI-Improvements-1.20-0.5.2.jar", "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/releases/download/v1.0/AI-Improvements-1.20-0.5.2.jar", "sha256": "575a4a8e00f982c064d54bb3e73e5cda2d14414de054a471a3daf3f58bdf560a"},
     {"name": "armorstandarms-forge-1.20.1-1.0.0.jar", "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/releases/download/v1.0/armorstandarms-forge-1.20.1-1.0.0.jar", "sha256": "721889623d5d76b4d1985ad5b40015a6be9fd7fcdde3f8cf13b1506493c87e98"},
@@ -40,7 +40,7 @@
     {"name": "nofirespread-forge-1.20.1-1.0.0.jar", "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/releases/download/v1.0/nofirespread-forge-1.20.1-1.0.0.jar", "sha256": "9656be3dddcb3d43482962bce4d6006dd7b2a01ca9041f40e817a35d8bcb8094"},
     {"name": "noglobalsounds-forge-1.20.1-1.0.0.jar", "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/releases/download/v1.0/noglobalsounds-forge-1.20.1-1.0.0.jar", "sha256": "5b0c3dc606422cbb2756f9083d7e5c97d2371968a5a54fb4ccf7f4baadf21ae6"},
     {"name": "oculus-mc1.20.1-1.8.0.jar", "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/releases/download/v1.0/oculus-mc1.20.1-1.8.0.jar", "sha256": "0945df0cba0f62b3901dd80c3268e5311b770ece78c78037a45db12ac0425fef"},
-    {"name": "Pehkui-3.8.2+1.20.1-forge.jar", "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/releases/download/v1.0/Pehkui-3.8.2%2B1.20.1-forge.jar", "sha256": "54210f454c166f65a1bcbbfe4ea52e6f73e07844a793c7132f1af4076a0f42fc"},
+    {"name": "Pehkui-3.8.2+1.20.1-forge.jar", "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/releases/download/v1.0/Pehkui-3.8.2+1.20.1-forge.jar", "sha256": "54210f454c166f65a1bcbbfe4ea52e6f73e07844a793c7132f1af4076a0f42fc"},
     {"name": "plasmovoice-forge-1.20.1-2.1.17.jar", "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/releases/download/v1.0/plasmovoice-forge-1.20.1-2.1.17.jar", "sha256": "2f2ae3a5856b44b460e72030a95318fc3657ae4c24ee3f3e16bcb5cbaa42e20d"},
     {"name": "rubidium-extra-0.5.4.4+mc1.20.1-build.131.jar", "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/releases/download/v1.0/rubidium-extra-0.5.4.4%2Bmc1.20.1-build.131.jar", "sha256": "32c28582040dfab4e167542bf319107296e9eff3cb17f4f576eba036f2d256da"},
     {"name": "starlight-1.1.2+forge.1cda73c.jar", "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/releases/download/v1.0/starlight-1.1.2%2Bforge.1cda73c.jar", "sha256": "e90763c86d362c7cb427dbb70e89985c11a882fdd69ae7d04ac2e23a106eb500"},
