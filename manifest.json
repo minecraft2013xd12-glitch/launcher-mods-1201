@@ -7,34 +7,24 @@
       "sha256": "575a4a8e00f982c064d54bb3e73e5cda2d14414de054a471a3daf3f58bdf560a"
     },
     {
-      "name": "Clumps-forge-1.20.1-12.0.0.4.jar",
-      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/releases/download/v1.0/Clumps-forge-1.20.1-12.0.0.4.jar",
-      "sha256": "1d1cfcf386f182b1d0bdbe4bd4fc57b96234e8c7468e95e1575ad4dd6433243a"
-    },
-    {
-      "name": "DEDsafio4RuletaFanProject-1.3.3.jar",
-      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/releases/download/v1.0/DEDsafio4RuletaFanProject-1.3.3.jar",
-      "sha256": "3071cdfa749f524d838fd487248532fda6e556756254a17456cc95184db65ca1"
-    },
-    {
-      "name": "Log-Begone-Forge-1.20.1-1.0.8.jar",
-      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/releases/download/v1.0/Log-Begone-Forge-1.20.1-1.0.8.jar",
-      "sha256": "7ac59d4a83c7841f46d1182b626f7b0d229b9159b8ec1a63d7a7dd40fc817adc"
-    },
-    {
-      "name": "Pehkui-3.8.2+1.20.1-forge.jar",
-      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/releases/download/v1.0/Pehkui-3.8.2+1.20.1-forge.jar",
-      "sha256": "54210f454c166f65a1bcbbfe4ea52e6f73e07844a793c7132f1af4076a0f42fc"
-    },
-    {
       "name": "armorstandarms-forge-1.20.1-1.0.0.jar",
       "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/releases/download/v1.0/armorstandarms-forge-1.20.1-1.0.0.jar",
       "sha256": "721889623d5d76b4d1985ad5b40015a6be9fd7fcdde3f8cf13b1506493c87e98"
     },
     {
+      "name": "Clumps-forge-1.20.1-12.0.0.4.jar",
+      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/releases/download/v1.0/Clumps-forge-1.20.1-12.0.0.4.jar",
+      "sha256": "1d1cfcf386f182b1d0bdbe4bd4fc57b96234e8c7468e95e1575ad4dd6433243a"
+    },
+    {
       "name": "cpm-pv-compat-1.1.3.jar",
       "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/releases/download/v1.0/cpm-pv-compat-1.1.3.jar",
       "sha256": "ede661b538760363d9158d3e80ff053bf2cf39dca341e3d4128d1b083e56cc98"
+    },
+    {
+      "name": "CustomPlayerModels-1.20-0.6.27a.jar",
+      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/releases/download/v1.0/CustomPlayerModels-1.20-0.6.27a.jar",
+      "sha256": "f4964fb5b008eea1401853c6ba19a623b5fd6f10e3e14c77d686d999a0bb7c42"
     },
     {
       "name": "darkcap-forge-1.20.1-1.0.7.jar",
@@ -117,6 +107,21 @@
       "sha256": "c84e13c6babfa876df27f54ec00511b89ece63e25b9ede84b01ef00edbd989fe"
     },
     {
+      "name": "embeddium-0.3.31+mc1.20.1.jar",
+      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/releases/download/v1.0/embeddium-0.3.31%2Bmc1.20.1.jar",
+      "sha256": "eed3d1325f2acc2fd4e69bb495e5ccb91d962126ac5330f0582ebc2a3daf47fb"
+    },
+    {
+      "name": "entityculling-forge-1.11.3-mc1.20.1.jar",
+      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/releases/download/v1.0/entityculling-forge-1.11.3-mc1.20.1.jar",
+      "sha256": "86de2a9fc6538bc26e71e5393ae72018eb9bb349a5dbaa0645fd194da5654b66"
+    },
+    {
+      "name": "fancymenu_forge_3.11.0_MC_1.20.1.jar",
+      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/releases/download/v1.0/fancymenu_forge_3.11.0_MC_1.20.1.jar",
+      "sha256": "c24fe00352e6e5ddcc8b5997d108dc1b8aa72c728612310de2c8d0f88c4c97be"
+    },
+    {
       "name": "ferritecore-6.0.1-forge.jar",
       "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/releases/download/v1.0/ferritecore-6.0.1-forge.jar",
       "sha256": "9c2c9396a49e796d88497758caa4637d2bcbb433c318e2dd9cebcffbaf0f6c54"
@@ -130,11 +135,6 @@
       "name": "gamemenumodoption-mc1.20.1-2.2.1.jar",
       "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/releases/download/v1.0/gamemenumodoption-mc1.20.1-2.2.1.jar",
       "sha256": "c2d9d21e776b95820d70169354b4669fcbd0791100a88a2b3892d4969b81c875"
-    },
-    {
-      "name": "geckolib-forge-1.20.1-4.8.4.jar",
-      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/releases/download/v1.0/geckolib-forge-1.20.1-4.8.4.jar",
-      "sha256": "c04abba4fd354dd8c0e8a732f1f05f4dca893d2e1d962b2ab128bbd411478747"
     },
     {
       "name": "geckolib-forge-1.20.1-4.8.6.jar",
@@ -152,9 +152,19 @@
       "sha256": "68310be7048d30f0e50b49d7021b4c0ed26b830dbd15f25d83119cedc6bdcbf4"
     },
     {
+      "name": "JustEnoughGuns-0.14.5-1.20.1.jar",
+      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/releases/download/v1.0/JustEnoughGuns-0.14.5-1.20.1.jar",
+      "sha256": "eee06ee8d93756235f6a888d7a0b8e176b76cd7e209a154e27899359138f9908"
+    },
+    {
       "name": "konkrete_forge_1.8.0_MC_1.20-1.20.1.jar",
       "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/releases/download/v1.0/konkrete_forge_1.8.0_MC_1.20-1.20.1.jar",
       "sha256": "e78686b92c3761ec26eb9d3c53efdd3d6ca77981cbd3723995e1163b7103ae0b"
+    },
+    {
+      "name": "Log-Begone-Forge-1.20.1-1.0.8.jar",
+      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/releases/download/v1.0/Log-Begone-Forge-1.20.1-1.0.8.jar",
+      "sha256": "7ac59d4a83c7841f46d1182b626f7b0d229b9159b8ec1a63d7a7dd40fc817adc"
     },
     {
       "name": "melody_forge_1.0.3_MC_1.20.1-1.20.4.jar",
@@ -177,14 +187,44 @@
       "sha256": "5b0c3dc606422cbb2756f9083d7e5c97d2371968a5a54fb4ccf7f4baadf21ae6"
     },
     {
+      "name": "oculus-mc1.20.1-1.8.0.jar",
+      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/releases/download/v1.0/oculus-mc1.20.1-1.8.0.jar",
+      "sha256": "0945df0cba0f62b3901dd80c3268e5311b770ece78c78037a45db12ac0425fef"
+    },
+    {
+      "name": "Pehkui-3.8.2+1.20.1-forge.jar",
+      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/releases/download/v1.0/Pehkui-3.8.2%2B1.20.1-forge.jar",
+      "sha256": "54210f454c166f65a1bcbbfe4ea52e6f73e07844a793c7132f1af4076a0f42fc"
+    },
+    {
+      "name": "plasmovoice-forge-1.20.1-2.1.17.jar",
+      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/releases/download/v1.0/plasmovoice-forge-1.20.1-2.1.17.jar",
+      "sha256": "2f2ae3a5856b44b460e72030a95318fc3657ae4c24ee3f3e16bcb5cbaa42e20d"
+    },
+    {
       "name": "rubidium-extra-0.5.4.4+mc1.20.1-build.131.jar",
-      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/releases/download/v1.0/rubidium-extra-0.5.4.4+mc1.20.1-build.131.jar",
+      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/releases/download/v1.0/rubidium-extra-0.5.4.4%2Bmc1.20.1-build.131.jar",
       "sha256": "32c28582040dfab4e167542bf319107296e9eff3cb17f4f576eba036f2d256da"
     },
     {
       "name": "starlight-1.1.2+forge.1cda73c.jar",
-      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/releases/download/v1.0/starlight-1.1.2+forge.1cda73c.jar",
+      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/releases/download/v1.0/starlight-1.1.2%2Bforge.1cda73c.jar",
       "sha256": "e90763c86d362c7cb427dbb70e89985c11a882fdd69ae7d04ac2e23a106eb500"
+    },
+    {
+      "name": "watermedia-3.0.4.jar",
+      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/releases/download/v1.0/watermedia-3.0.4.jar",
+      "sha256": "1dc4a334d421792baaf56eff7fac4e0f999bbd702be5a41ab8a0ab48b747680f"
+    },
+    {
+      "name": "watermedia_binaries-3.0.4.jar",
+      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/releases/download/v1.0/watermedia_binaries-3.0.4.jar",
+      "sha256": "f25d3f4021489e49bbd3adc949afcca429f5d1e236834328166fabf75db3c2e3"
+    },
+    {
+      "name": "DEDsafio4RuletaFanProject-1.3.3.jar",
+      "url": "https://github.com/minecraft2013xd12-glitch/launcher-mods-1201/releases/download/v1.0/DEDsafio4RuletaFanProject-1.3.3.jar",
+      "sha256": "3071cdfa749f524d838fd487248532fda6e556756254a17456cc95184db65ca1"
     }
   ],
   "packs": [
